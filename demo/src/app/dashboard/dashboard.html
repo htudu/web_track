@@ -1,3 +1,7 @@
-<h2>Dashboard</h2>
-<p>Welcome to your dashboard.</p>
-<button type="button" (click)="logout()">Log out</button>
+﻿<header class="topbar"><div><strong>Building Monitor</strong><span>IoT dashboard</span></div><nav><a routerLink="/alerts">Alerts</a><button type="button" (click)="logout()">Log out</button></nav></header>
+<main class="page">
+  <div class="intro"><div><p class="eyebrow">SMART BUILDING</p><h1>Dashboard</h1><p>Monitor your devices and recent alerts.</p></div><span class="demo-badge">Simulated demo data</span></div>
+  <div class="grid summary"><app-summary-card label="Total devices" [value]="devices.devices().length" /><app-summary-card label="Online" [value]="devices.onlineCount()" /><app-summary-card label="Active alerts" [value]="alerts.activeCount()" /></div>
+  <section><app-device-list [devices]="devices.devices()" /></section>
+  <section><div class="section-heading"><h2>Recent alerts</h2><a routerLink="/alerts">View all →</a></div><app-alert-list [alerts]="alerts.alerts()" (acknowledge)="alerts.acknowledge($event)" /></section>
+</main>

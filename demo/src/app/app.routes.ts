@@ -12,4 +12,6 @@ export const routes: Routes = [
   { path: 'login', component: Login },
   { path: 'register', component: Register },
   { path: 'dashboard', component: Dashboard, canActivate: [requireLogin] },
+  { path: 'devices/:id', loadComponent: () => import('./iot/iot.pages').then(m => m.DeviceDetailComponent), canActivate: [requireLogin] },
+  { path: 'alerts', loadComponent: () => import('./iot/iot.pages').then(m => m.AlertsComponent), canActivate: [requireLogin] },
 ];

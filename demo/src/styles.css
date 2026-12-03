@@ -2,3 +2,20 @@ body {
   margin: 0;
   font-family: "Segoe UI", Arial, sans-serif;
 }
+/* IoT dashboard styles */
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fb; color: #18243a; }
+.topbar { background: #172b4d; color: white; padding: 18px max(24px, calc((100% - 1100px) / 2)); display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.topbar span { display: block; color: #b6c5de; font-size: 12px; margin-top: 4px; }
+nav { display: flex; gap: 20px; align-items: center; } nav a { color: white; }
+.page { max-width: 1100px; margin: 0 auto; padding: 32px 24px 60px; }
+.intro, .section-heading, .device-heading, .alert { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+h1 { margin: 4px 0; } h2 { font-size: 20px; } h3 { font-size: 16px; margin: 0; } p { color: #617089; line-height: 1.5; }
+.eyebrow { color: #486ac7; font-size: 12px; font-weight: bold; letter-spacing: .1em; }
+.demo-badge, .status { border-radius: 20px; padding: 6px 10px; background: #e5f6ef; color: #16734d; font-size: 12px; white-space: nowrap; }
+.demo-badge { background: #e7edff; color: #3454a7; } .offline { background: #fff0e7; color: #a34c1d; }
+.grid { display: grid; gap: 16px; } .summary { grid-template-columns: repeat(3, 1fr); margin: 28px 0 36px; } .devices { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } .details { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 28px; }
+.card, .alert { background: white; border: 1px solid #e1e7f0; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px #1c325b0a; }
+.card > span { display: block; color: #617089; } .card > strong { display: block; font-size: 28px; margin-top: 10px; } .device a { display: inline-block; margin-top: 18px; }
+section { margin-top: 36px; } .alert { margin-bottom: 10px; } .alert p { margin: 0 0 6px; color: #18243a; } a { color: #345db9; } button, select { font: inherit; border: 1px solid #cdd7e6; border-radius: 7px; padding: 8px 12px; background: white; color: #263b5c; cursor: pointer; } button:disabled { opacity: .5; cursor: not-allowed; }
+.history { display: flex; flex-wrap: wrap; gap: 8px; } .history span { background: #eef3ff; padding: 8px; border-radius: 6px; }
+@media (max-width: 600px) { .summary { grid-template-columns: 1fr; } .intro, .alert { align-items: flex-start; flex-direction: column; } }

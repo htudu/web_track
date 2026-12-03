@@ -1,0 +1,3 @@
+@for (alert of alerts; track alert.id) { <article class="alert"><div><p>{{ alert.message }}</p><a [routerLink]="['/devices', alert.deviceId]">View device</a></div>
+  @if (alert.acknowledged) { <span>Acknowledged</span> } @else { <button type="button" (click)="acknowledge.emit(alert.id)">Acknowledge</button> }</article> }
+  @empty { <p>No alerts to show.</p> }

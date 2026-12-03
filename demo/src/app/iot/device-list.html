@@ -1,0 +1,2 @@
+<div class="section-heading"><h2>Devices</h2><label>Filter <select (change)="setFilter($event)"><option value="all">All devices</option><option value="online">Online</option><option value="offline">Offline</option></select></label></div>
+  <div class="grid devices">@for (device of filteredDevices; track device.id) { <app-device-card [device]="device" /> } @empty { <p>No devices match this filter.</p> }</div>

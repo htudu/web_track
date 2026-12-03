@@ -1,0 +1,1 @@
+<div class="card"><h2>Recent readings</h2><p>Sample historical values ({{ device.unit || 'off / on' }})</p><div class="history">@for (value of device.history; track $index) { <span>{{ value }}</span> }</div></div>

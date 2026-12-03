@@ -1,0 +1,1 @@
+<div class="card"><h2>Controls</h2>@if (device.kind === 'switch') { <button type="button" [disabled]="!device.online" (click)="toggle.emit()">Turn {{ device.value ? 'off' : 'on' }}</button><p>Simulated command; no physical device is controlled.</p> } @else { <p>This sensor has no available controls.</p> }</div>

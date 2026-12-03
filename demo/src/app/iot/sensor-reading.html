@@ -1,0 +1,1 @@
+<div class="card"><h2>Current reading</h2><strong class="reading">{{ device.kind === 'switch' ? (device.value ? 'On' : 'Off') : device.value + device.unit }}</strong><p>{{ device.online ? 'Device online' : 'Last recorded value · device offline' }}</p></div>

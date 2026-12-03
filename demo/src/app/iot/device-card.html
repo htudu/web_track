@@ -1,0 +1,3 @@
+<article class="card device"><div class="device-heading"><h3>{{ device.name }}</h3><span [class.offline]="!device.online" class="status">{{ device.online ? 'Online' : 'Offline' }}</span></div>
+    <p>{{ device.location }}</p><strong>{{ device.kind === 'switch' ? (device.value ? 'On' : 'Off') : device.value + device.unit }}</strong>
+    <a [routerLink]="['/devices', device.id]">View details →</a></article>
